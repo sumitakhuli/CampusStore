@@ -21,4 +21,10 @@ The home screen is in `src/app/index.tsx`.
 - **Styles:** all in `StyleSheet.create`.
 - **Safe area:** `SafeAreaView` from `react-native-safe-area-context`. Every piece of text sits inside a `Text` component.
 
+### Screenshots
+
+| Home | Small phone with search text |
+| --- | --- |
+| <img src="screenshots/screenshot-1-home.png" width="250" /> | <img src="screenshots/screenshot-2-small-phone-search.png" width="250" /> |
+
 Tag: `assignment-1`
